@@ -36,3 +36,8 @@ A GitHub Actions workflow [update.yaml](.github/workflows/update.yml) runs this 
 
 ## Check it out for yourself!
 Link to streamlit web app: https://f1-mid-analysis.streamlit.app/
+
+## Screenshots
+![Screenshot1](Screenshots/Screenshot1.png)
+![Screenshot2](Screenshots/Screenshot2.png)
+![Screenshot3](Screenshots/Screenshot3.png)
